@@ -1,0 +1,18 @@
+# PHP
+vendor/
+/.env
+/node_modules/
+*.log
+.idea/
+.vscode/
+.DS_Store
+
+# Composer
+composer.lock
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+
+# XAMPP backup files
+*.sql
